@@ -1,0 +1,33 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in,top=0.96in,bottom=0.98in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,microtype,graphicx,xcolor,booktabs,enumitem,fancyhdr,titlesec}
+\usepackage[pdfencoding=auto]{hyperref}
+\definecolor{ink}{HTML}{153443}\definecolor{teal}{HTML}{027365}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Bubble connectivity and competing fronts on an expanding background}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}PC-3815\quad/\quad Cosmology}
+\fancyhead[R]{\sffamily\small\color{ink}Bubble connectivity and competing fronts}
+\fancyfoot[R]{\sffamily\small\color{teal}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\mainhead}[1]{\section*{#1}}
+\newcommand{\subsec}[1]{\subsection*{#1}}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{teal}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\setlist{leftmargin=1.4em,topsep=3pt,itemsep=2pt,parsep=0pt}
+\newcommand{\tightlist}{}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\emergencystretch=2em\raggedbottom
+\clubpenalty=5000\widowpenalty=5000\displaywidowpenalty=5000
+\begin{document}
+{\sffamily\color{ink}\bfseries\fontsize{22}{25}\selectfont Bubble connectivity and competing fronts\\on an expanding background\par}
+\vspace{5pt}
+{\small\sffamily\color{teal}PC-3815\qquad First-order phase transitions\hfill 20 December 2026\par}
+\vspace{5pt}
+{\small\textbf{Abstract.}\enspace For a thermal transition in flat expanding space, we derive two finite tests which bracket the infinite-volume connectivity time. Examples with common temperature-dependent rates and different expansion histories give disjoint rigorous intervals for the false-vacuum fraction at onset. A conditional Poisson construction retains spatial correlations when multiple phases nucleate and are subsequently replaced by competing fronts. For two generations moving at different speeds, we compute the exact long-time decay coefficient for the fraction outside the terminal phases. Its first correction changes from cubic to quadratic order as the secondary rate overtakes the primary rate. We also report first-wrapping measurements from 1,024 draws of three paired histories each.\par}
+\input{PROOF.tex}
+\input{CORRECTION.tex}
+\input{NUMERICS.tex}
+\end{document}
